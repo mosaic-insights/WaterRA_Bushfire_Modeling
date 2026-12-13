@@ -62,11 +62,11 @@ The library can be installed using `pip` and assumes that you have a functioning
 The recommended route is conda (we suggest [Miniforge](https://github.com/conda-forge/miniforge/releases)) with the provided `environment.yml`, which creates a new environment with all dependencies, including the patched `pysheds` and `veneer-py`. From the command prompt, in this directory:
 
 ```
-mamba env create -f environment.yml
-mamba activate bushfire-py313
+conda env create -f environment.yml
+conda activate bushfire-py313
 ```
 
-See [INSTALLATION-MINIFORGE.md](INSTALLATION-MINIFORGE.md) for step-by-step instructions.
+If you have `mamba` (Miniforge includes it), `mamba env create -f environment.yml` does the same thing. See [INSTALLATION-MINIFORGE.md](INSTALLATION-MINIFORGE.md) for step-by-step instructions.
 
 In environments without conda, install the dependencies with pip:
 
