@@ -59,19 +59,22 @@ The library can be installed using `pip` and assumes that you have a functioning
 
 ### Dependencies
 
-We have assumed the user has an existing Python distribution including the most common libraries for scientific and numerical computing (eg `numpy`, `scipy`, `pandas`). Additiona dependencies are listed in `requirements.txt` and can be installed using conda from the command prompt:
+The recommended route is conda (we suggest [Miniforge](https://github.com/conda-forge/miniforge/releases)) with the provided `environment.yml`, which creates a new environment with all dependencies, including the patched `pysheds` and `veneer-py`. From the command prompt, in this directory:
 
 ```
-conda install --yes --file requirements.txt
+mamba env create -f environment.yml
+mamba activate bushfire-py313
 ```
 
-In environments without conda, install with pip:
+See [INSTALLATION-MINIFORGE.md](INSTALLATION-MINIFORGE.md) for step-by-step instructions.
+
+In environments without conda, install the dependencies with pip:
 
 ```
 pip install -r requirements.txt
 ```
 
-If you don't currently have a Python environment, we recommend using [Miniforge](https://github.com/conda-forge/miniforge/releases) as a starting point. See [INSTALLATION-MINIFORGE.md](INSTALLATION-MINIFORGE.md) for instructions on installing this package and the required dependencies in Miniforge.
+Note that `requirements.txt` is a pip requirements file: don't pass it to `conda install --file`, which fails with an "invalid matchspec" error on the GitHub URLs it contains.
 
 ### Install core library
 

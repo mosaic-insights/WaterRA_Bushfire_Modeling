@@ -8,7 +8,7 @@ matplotlib_scalebar
 
 # elevation # no longer needed?
 
-pysheds
+https://github.com/joelrahman/pysheds/archive/refs/heads/master.zip # patched pysheds (numpy 2.0 compat)
 dask[distributed]
 boto3
 cql2 # Required by calculate_fire_severity() method
